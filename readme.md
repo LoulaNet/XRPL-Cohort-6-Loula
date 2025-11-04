@@ -483,7 +483,7 @@ When `outXrp: true` is set, the system:
 
 ### a. Creating ESCROW
 
-**Purpose:** Lock XRP amount as guarantee. If DEX fails, finish escrow to deliver XRP. If DEX succeeds, cancel escrow.
+**Purpose:** We use Escrow to prevent transaction failures on the DEX, ensuring fail-safe supplier payments through supplementary Escrow mechanisms. Lock XRP amount as guarantee. If DEX fails, finish escrow to deliver XRP. If DEX succeeds, cancel escrow. 
 
 ```typescript
 // Step 1: Calculate target XRP
