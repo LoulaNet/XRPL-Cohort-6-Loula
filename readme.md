@@ -1,5 +1,5 @@
 # Company Overview
-Loula is tackling cross-border payments and USD shortages for businesses in high-friction, overlooked emerging markets. We're building an end-to-end platform solving their overseas supplier payment, operations, and credit needs through hybrid fiat and on-chain platform.
+[Loula](https://getloula.com) is tackling cross-border payments and USD shortages for businesses in high-friction, overlooked emerging markets. We're building an end-to-end platform solving their overseas supplier payment, operations, and credit needs through hybrid fiat and on-chain platform.
 
 # Loula Ripple Service (XRPL) - Complete Guide (Cohort 6)
 
