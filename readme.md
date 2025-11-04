@@ -1,3 +1,6 @@
+# Company Overview
+Loula is tackling cross-border payments and USD shortages for businesses in high-friction, overlooked emerging markets. We're building an end-to-end platform solving their overseas supplier payment, operations, and credit needs through hybrid fiat and on-chain platform.
+
 # Loula Ripple Service (XRPL) - Complete Guide (Cohort 6)
 
 This document explains the XRPL integration in `ripple.service.ts`, covering wallet management, payment processing, fee handling, escrow and DEX-based cross-currency swaps.
